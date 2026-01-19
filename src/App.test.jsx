@@ -11,3 +11,4 @@ describe('App test suite', () => {
     ).toBeInTheDocument();
   });
 });
+export default App;
